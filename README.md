@@ -74,11 +74,11 @@ A parking management application integrating **license plate recognition**, QR v
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [Treasure Hunter Game](https://github.com/tKrulreal/Treasure-Hunters))
+### ⚡ [NEXORA](https://github.com/Olympic-NEU/Nexora)
 
-"Treasure Hunter" is a 2D adventure game developed using Unity, featuring a classic yet challenging platformer style.
 
-**Stack:** Python · llama.cpp · Performance Benchmarking
+
+**Stack:** Next.js · Docker · PostgreSQL
 
 </td>
 </tr>
