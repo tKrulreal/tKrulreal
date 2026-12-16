@@ -76,7 +76,7 @@ A parking management application integrating **license plate recognition**, QR v
 
 ### ⚡ [NEXORA](https://github.com/Olympic-NEU/Nexora)
 
-
+Open-source platforms help businesses within the same supply chain to trace the origin of goods across organizational boundaries.
 
 **Stack:** Next.js · Docker · PostgreSQL
 
