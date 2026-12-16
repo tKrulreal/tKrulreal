@@ -74,9 +74,9 @@ A parking management application integrating **license plate recognition**, QR v
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [Model Serving & Inference Lab](https://github.com/tKrulreal/Day20-Track2-ModelServing-Lab)
+### ⚡ [Treasure Hunter Game](https://github.com/tKrulreal/Treasure-Hunters))
 
-Hands-on exploration of LLM serving and inference optimization, including TTFT/TPOT measurement, benchmarking, and load testing.
+"Treasure Hunter" is a 2D adventure game developed using Unity, featuring a classic yet challenging platformer style.
 
 **Stack:** Python · llama.cpp · Performance Benchmarking
 
